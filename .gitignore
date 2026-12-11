@@ -1,0 +1,17 @@
+.hvigor/
+node_modules/
+oh_modules/
+build/
+entry/build/
+*.hap
+*.app
+*.p12
+*.p7b
+*.cer
+*.key
+.env
+.env.*
+local.properties
+signing-config.json5
+*.log
+
