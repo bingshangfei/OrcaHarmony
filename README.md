@@ -32,8 +32,11 @@ No signing material, pairing secret, token, or real user data belongs in this re
 
 - `docs/rewrite-provenance-audit.md` explains the clean-room boundary and acceptance evidence.
 - `docs/protocol-boundary.md` records the separately implemented compatibility contract.
-- `docs/brand/README.md` records the new mark direction and generation prompts.
+- `docs/brand/README.md` records the new mark directions and local generation process.
 - `LICENSE` is intentionally absent until the owner selects the publication licence.
+- `docs/build-and-verification.md` records the clean build, tests, HAP hash, and emulator evidence.
+- `docs/feature-gap.md` lists the honest first-candidate limits.
+- `docs/release-risk.md` records unresolved licence, provenance, and compatibility risks.
 
 ## Ownership and compatibility
 

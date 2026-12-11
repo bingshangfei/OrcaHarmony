@@ -1,0 +1,7 @@
+Command: git rev-list --max-parents=0 HEAD
+Output: 03431b047644a2ec37f844c5926b04c26e3f22da
+
+Command: git merge-base HEAD c702046; git merge-base HEAD dc69c99
+Output: no merge base (both commands returned non-zero with no commit)
+
+The publication root is an orphan commit. The old audit branch is represented only through docs/rewrite-provenance-audit.md, not as a Git ancestor or copied source tree.

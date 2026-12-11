@@ -1,0 +1,7 @@
+{
+  "string": [
+    { "name": "app_name", "value": "OrcaHarmony" },
+    { "name": "module_desc", "value": "Direct LAN companion for Orca workspaces" },
+    { "name": "ability_desc", "value": "Connect to an Orca desktop runtime" }
+  ]
+}
