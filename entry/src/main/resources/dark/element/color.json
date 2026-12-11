@@ -1,0 +1,11 @@
+{
+  "color": [
+    { "name": "canvas", "value": "#17211F" },
+    { "name": "ink", "value": "#F1ECDD" },
+    { "name": "muted", "value": "#B7BAAD" },
+    { "name": "coral", "value": "#DD8B70" },
+    { "name": "weed", "value": "#8FAE9A" },
+    { "name": "paper", "value": "#222D2A" },
+    { "name": "line", "value": "#40514A" }
+  ]
+}

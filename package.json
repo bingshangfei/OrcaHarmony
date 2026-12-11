@@ -1,0 +1,15 @@
+{
+  "name": "orcaharmony-protocol-tests",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/core.test.mjs tests/crypto.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.15"
+  },
+  "devDependencies": {
+    "tweetnacl": "^1.0.3"
+  }
+}
