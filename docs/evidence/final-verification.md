@@ -33,4 +33,6 @@ Clean build:
 - Size: 380901 bytes
 - SHA-256: `A43C8E0EE64E46769B3CB7D8765F48527DE464F98ECCAEB1915F6E94206CFD0B`
 
-Screenshots are current-source simulator captures. They cover home, pairing, and settings/about. Workspace/session captures are omitted because no non-sensitive desktop pairing offer was available, and the candidate must not fabricate a successful catalogue.
+Final standalone HAP installation succeeded on `127.0.0.1:5555`; `aa start` succeeded and the app PID was observed. `docs/screenshots/standalone-final.png` was then captured from the running standalone package.
+
+Screenshots are current-source simulator captures. They cover home, pairing, settings/about, and the final standalone install. Workspace/session captures are omitted because no non-sensitive desktop pairing offer was available, and the candidate must not fabricate a successful catalogue.
