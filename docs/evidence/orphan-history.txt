@@ -4,4 +4,11 @@ Output: 03431b047644a2ec37f844c5926b04c26e3f22da
 Command: git merge-base HEAD c702046; git merge-base HEAD dc69c99
 Output: no merge base (both commands returned non-zero with no commit)
 
-The publication root is an orphan commit. The old audit branch is represented only through docs/rewrite-provenance-audit.md, not as a Git ancestor or copied source tree.
+The shared Orca worktree's branch root is an orphan commit. The old audit branch is represented only through docs/rewrite-provenance-audit.md, not as a Git ancestor or copied source tree.
+
+The shared object database still contains refs to old branches, so a clean standalone Git export was made from the candidate tree into `C:/Users/MR/orca/workspaces/OrcaHarmony/cleanroom-standalone`.
+
+Standalone command: `git rev-list --max-parents=0 HEAD`
+Standalone output: `c46d06af202d5cda0874972f612377309f7552ae`
+
+Standalone branch list contains only `cleanroom/orcaharmony-v1`; no tags and no parent link to c702046 or dc69c99 exist in that repository. Its second commit has an intentionally empty tree delta and records the candidate milestone.
