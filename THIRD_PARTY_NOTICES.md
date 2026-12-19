@@ -1,6 +1,6 @@
 # Third-party notices
 
-This candidate uses the following independently obtained dependency. It was acquired from its npm distribution and is not a binary or source copied from a previous client tree.
+This candidate uses the following independently obtained dependencies. They were downloaded from the npm registry during this task and are not copied from an older OrcaNext working tree.
 
 ## tweetnacl 1.0.3
 
@@ -8,4 +8,4 @@ This candidate uses the following independently obtained dependency. It was acqu
 - Registry integrity: `sha512-6rt+RN7aOi1nGMyC4Xa5DdYiukl2UWCbcJft7YhxReBGQD7OAM8Pbxw6YMo4r2diNEA8FEmu32YOn9rhaiE5yw==`.
 - Licence: Unlicense. The full notice is in `LICENSE-UNLICENSE-TWEETNACL.txt`.
 
-The application code and original material are licensed under Apache-2.0. TweetNaCl remains under the Unlicense; the notices above and below are preserved in full and apply independently.
+The application project itself has no selected publication licence yet; until one is added, all rights in the project are reserved by the project owner and no third-party use is licensed.

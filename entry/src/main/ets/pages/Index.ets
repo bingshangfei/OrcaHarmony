@@ -299,7 +299,7 @@ struct Index {
             .fontSize(13).lineHeight(20)
         }.width('100%').padding(18).backgroundColor($r('app.color.paper')).borderRadius(18)
           .margin({ left: 22, right: 22 }).alignItems(HorizontalAlign.Start)
-        Text('app.orcaharmony.mobile · Apache-2.0')
+        Text('app.orcaharmony.mobile · licence and publication decision pending')
           .fontSize(11).fontColor($r('app.color.muted')).margin({ left: 22, right: 22, bottom: 24 })
       }.width('100%')
     }.width('100%').height('100%').backgroundColor($r('app.color.canvas'))
