@@ -2,7 +2,7 @@
 
 ## Stop conditions
 
-Nothing in this candidate is ready for public publication. The project owner must still decide the replacement licence, visibility, release identity, and whether any third-party dependency wording needs counsel review. Do not push, tag, create a public repository, or publish a release before that decision.
+Publication status update (2026-12-19): the candidate is now published as the public repository `bingshangfei/OrcaHarmony` (branch `main`, single squash commit `b25395f6`), while the licence decision is still open. Interim position: **all rights reserved**; the absence of a `LICENSE` means no third-party use, distribution, or derivative work is licensed, and the owner must still select the replacement licence, release identity, and whether any third-party dependency wording needs counsel review before granting any licence or accepting external contributions.
 
 ## Provenance
 

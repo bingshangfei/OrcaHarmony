@@ -8,4 +8,4 @@ This candidate uses the following independently obtained dependencies. They were
 - Registry integrity: `sha512-6rt+RN7aOi1nGMyC4Xa5DdYiukl2UWCbcJft7YhxReBGQD7OAM8Pbxw6YMo4r2diNEA8FEmu32YOn9rhaiE5yw==`.
 - Licence: Unlicense. The full notice is in `LICENSE-UNLICENSE-TWEETNACL.txt`.
 
-The application project itself has no selected publication licence yet.
+The application project itself has no selected publication licence yet; until one is added, all rights in the project are reserved by the project owner and no third-party use is licensed.

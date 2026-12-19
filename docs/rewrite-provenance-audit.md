@@ -2,6 +2,10 @@
 
 Audit date: 2026-12-11
 
+## Publication mapping
+
+The public repository `bingshangfei/OrcaHarmony` publishes branch `main` as a single squash commit `b25395f6`, whose tree equals the audited candidate `7e1a8f6` of the orphan publication line described below. The commit hashes in this document (`03431b0`, `c46d06a`, `7e1a8f6`, `c702046`, `dc69c99`) refer to the local orphan and audit history and are intentionally not present in the public repository; the squash commit is the publication form of the same tree.
+
 ## Scope and method
 
 This review covers the local branch `bingshangfei/rainbowfish` at `c702046f3254200a1c58a28d640d79e509422f8f` and its ancestor `dc69c99ab620bf0aa15c7b8d033190a1925f3cf7`. Both commits are treated only as a local behavioural reference. They are not parents of this publication line and their blobs are not imported.

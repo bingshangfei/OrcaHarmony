@@ -2,7 +2,7 @@
 
 Verification date: 2026-12-12
 
-The final repeatable build was run from the standalone export at `C:/Users/MR/orca/workspaces/OrcaHarmony/cleanroom-standalone`, whose `.git` object store contains only this candidate.
+The final repeatable build was run from a standalone Git export that contained only this candidate (the export lived outside this repository; its local path is intentionally omitted).
 
 ## Toolchain
 
@@ -56,11 +56,11 @@ The unsigned HAP installed successfully after clearing an older local candidate 
 
 Captured from this source package with `hdc shell snapshot_display`:
 
-- `docs/screenshots/home.png` (1320 x 2232)
-- `docs/screenshots/pairing.png` (1320 x 2232)
-- `docs/screenshots/settings.png` (1320 x 2232)
-- `docs/screenshots/home-primary.png` (pre-fix evidence)
-- `docs/screenshots/home-bottom.png` (pre-fix scrolled evidence)
+- `docs/screenshots/home.jpg` (1320 x 2232)
+- `docs/screenshots/pairing.jpg` (1320 x 2232)
+- `docs/screenshots/settings.jpg` (1320 x 2232)
+- `docs/screenshots/home-primary.jpg` (pre-fix evidence)
+- `docs/screenshots/home-bottom.jpg` (pre-fix scrolled evidence)
 
 The root `Stack` now receives bottom padding and expands the bottom system safe area. The post-fix UI tree reports the home `Scroll` at `117..2094` and the last visible text ending at `1977`; no element exceeded the page boundary. Pairing and settings pages also rendered without a crash.
 

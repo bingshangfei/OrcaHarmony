@@ -19,11 +19,11 @@ Relay routing, camera pairing, chat submission, attachments, terminal control, b
 The supported local toolchain is DevEco Studio 26.0.0.865 with HarmonyOS SDK 26.0.0.105 and API 26. The unsigned command-line build is documented in `docs/build-and-verification.md`. Commands are run with a module-level parallelism limit on the development machine.
 
 ```powershell
-$env:DEVECO_SDK_HOME = 'D:\Program Files\Huawei\DevEco Studio\sdk'
-$env:JAVA_HOME = 'D:\Program Files\Huawei\DevEco Studio\jbr'
-& 'D:\Program Files\Huawei\DevEco Studio\tools\ohpm\bin\ohpm.bat' install --all
-& 'D:\Program Files\Huawei\DevEco Studio\tools\hvigor\bin\hvigorw.bat' clean --no-daemon
-& 'D:\Program Files\Huawei\DevEco Studio\tools\hvigor\bin\hvigorw.bat' assembleHap --mode module -p product=default -p module=entry@default -p buildMode=debug --no-daemon --no-parallel
+$env:DEVECO_SDK_HOME = '<DevEco Studio install dir>\sdk'
+$env:JAVA_HOME = '<DevEco Studio install dir>\jbr'
+& '<DevEco Studio install dir>\tools\ohpm\bin\ohpm.bat' install --all
+& '<DevEco Studio install dir>\tools\hvigor\bin\hvigorw.bat' clean --no-daemon
+& '<DevEco Studio install dir>\tools\hvigor\bin\hvigorw.bat' assembleHap --mode module -p product=default -p module=entry@default -p buildMode=debug --no-daemon --no-parallel
 ```
 
 No signing material, pairing secret, token, or real user data belongs in this repository.
@@ -33,8 +33,9 @@ No signing material, pairing secret, token, or real user data belongs in this re
 - `docs/rewrite-provenance-audit.md` explains the clean-room boundary and acceptance evidence.
 - `docs/protocol-boundary.md` records the separately implemented compatibility contract.
 - `docs/brand/README.md` records the new mark directions and local generation process.
-- `LICENSE` is intentionally absent until the owner selects the publication licence.
+- The publication licence has not been selected yet: until the owner adds a `LICENSE`, **all rights are reserved** and no third-party use, distribution, or derivative work is licensed.
 - `docs/build-and-verification.md` records the clean build, tests, HAP hash, and emulator evidence.
+- `docs/contributing.md` records contribution rules and the AI-assistance disclosure for this line.
 - `docs/feature-gap.md` lists the honest first-candidate limits.
 - `docs/release-risk.md` records unresolved licence, provenance, and compatibility risks.
 
