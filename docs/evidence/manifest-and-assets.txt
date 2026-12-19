@@ -1,0 +1,11 @@
+Audited old path count: 315
+Publication files excluded legacy screenshots, old interface SVGs, bot avatars, terminal bundles, old implementation, old tests, and old docs.
+No file-content SHA-256 match was found against an old path in the local old tree. The only duplicate publication hash is the intentionally repeated full TweetNaCl Unlicense notice.
+Five conventional path names overlap (`README.md`, `.gitignore`, `build-profile.json5`, `hvigorfile.ts`, `oh-package.json5`), but their contents differ. Conventional build metadata remains a documented low risk.
+
+The full new dependency notices are in THIRD_PARTY_NOTICES.md, LICENSE-UNLICENSE-TWEETNACL.txt, and entry/src/main/ets/vendor/tweetnacl/LICENSE.txt.
+
+Brand source and raster hashes are recorded in docs/brand/hashes.json and docs/brand/README.md.
+Simulator screenshot hashes are recorded in docs/screenshots/README.md.
+
+No credentials, pairing codes, signing certificates, private keys, tokens, or user data were committed.
